@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6e9ec" />
+  <title>Feliz Día de la Madre ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content reveal">
+        <p class="eyebrow">15 de agosto · Para la mejor mamá</p>
+        <h1>Feliz Día de la Madre, <span>Mamá</span> ❤️</h1>
+        <p class="hero__text">
+          Hice este pequeño rincón para recordarte algo que a veces no digo lo suficiente:
+          gracias por estar conmigo, por apoyarme y por quererme siempre.
+        </p>
+
+        <button class="primary-btn" id="openLetter">
+          Abrir mi carta para ti 💌
+        </button>
+
+        <p class="scroll-hint">Desliza para ver más ↓</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__header reveal">
+        <p class="eyebrow">Nuestros recuerdos</p>
+        <h2>Momentos que siempre voy a guardar</h2>
+        <p>
+          Algunas fotos guardan mucho más que una imagen: guardan momentos,
+          personas y pedacitos de nuestra historia.
+        </p>
+      </div>
+
+      <div class="gallery">
+        <article class="photo-card reveal">
+          <img src="fotos/recuerdo1.png" alt="Recuerdo especial 1">
+          <div>
+            <span>Recuerdo #1</span>
+            <p>Por todas esas veces que convertiste un día normal en uno especial.</p>
+          </div>
+        </article>
+
+        <article class="photo-card reveal">
+          <img src="fotos/recuerdo2.png" alt="Recuerdo especial 2">
+          <div>
+            <span>Recuerdo #2</span>
+            <p>Por los consejos, las risas y los momentos que siempre voy a recordar.</p>
+          </div>
+        </article>
+
+        <article class="photo-card reveal">
+          <img src="fotos/recuerdo3.png" alt="Recuerdo especial 3">
+          <div>
+            <span>Recuerdo #3</span>
+            <p>Por acompañarme incluso cuando no sabía muy bien hacia dónde iba.</p>
+          </div>
+        </article>
+        <article class="photo-card reveal">
+          <img src="fotos/recuerdo4.png" alt="Un recuerdo familiar especial">
+          <div>
+            <span>Recuerdo #4</span>
+            <p>Porque muchos de mis mejores recuerdos empiezan y terminan con nuestra familia.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-card reveal">
+        <div class="quote-mark">“</div>
+        <p>
+          Tal vez no pueda devolverte todo lo que has hecho por mí,
+          pero sí puedo recordarte hoy y siempre cuánto te quiero.
+        </p>
+        <span>Con mucho amor ❤️</span>
+      </div>
+    </section>
+
+    <section class="section reasons">
+      <div class="section__header reveal">
+        <p class="eyebrow">Gracias, mamá</p>
+        <h2>Por tantas cosas</h2>
+      </div>
+
+      <div class="reasons-grid">
+        <div class="reason reveal">
+          <span>01</span>
+          <h3>Por tu paciencia</h3>
+          <p>Porque has sabido estar incluso en mis momentos más difíciles.</p>
+        </div>
+        <div class="reason reveal">
+          <span>02</span>
+          <h3>Por tu apoyo</h3>
+          <p>Porque muchas veces creíste en mí incluso antes de que yo lo hiciera.</p>
+        </div>
+        <div class="reason reveal">
+          <span>03</span>
+          <h3>Por tu cariño</h3>
+          <p>Porque siempre has hecho que tenga un lugar al que puedo llamar hogar.</p>
+        </div>
+        <div class="reason reveal">
+          <span>04</span>
+          <h3>Por ser tú</h3>
+          <p>Porque no necesito una razón especial para sentirme afortunado de tenerte.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="final-card reveal">
+        <p class="eyebrow">Y una última cosa...</p>
+        <h2>Te quiero mucho, mamá.</h2>
+        <p>
+          Espero que hoy tengas un día tan bonito como todos los que tú has hecho
+          especiales para mí. Feliz Día de la Madre. ❤️
+        </p>
+        <button class="secondary-btn" id="celebrate">Toca aquí 🎉</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="letterModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="letter" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <button class="close-btn" data-close aria-label="Cerrar">×</button>
+      <p class="eyebrow">Una carta para ti</p>
+      <h2 id="letterTitle">Mamá ❤️</h2>
+      <p>
+        Quería aprovechar este día para decirte gracias. Gracias por todo lo que
+        has hecho por mí, por cada consejo, por cada preocupación, por cada vez
+        que has estado cuando te necesitaba y también por todas esas cosas que
+        haces sin esperar nada a cambio.
+      </p>
+      <p>
+        Sé que no siempre digo estas cosas, pero valoro muchísimo tenerte en mi
+        vida. Una gran parte de la persona que soy hoy existe gracias a ti.
+      </p>
+      <p>
+        Deseo que hoy puedas sentir aunque sea un poquito de todo el cariño que
+        tú has dado durante tantos años.
+      </p>
+      <p class="signature">
+        Feliz Día de la Madre.<br>
+        <strong>Te quiero muchísimo. ❤️</strong><br>
+        — Tu hijo
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
